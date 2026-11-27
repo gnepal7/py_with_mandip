@@ -61,6 +61,3 @@ s1.skill3()  # Output: Son's skill: Coding
 """
 4. Hierarchical inheritance: multiple classes inherit from a single class.
 """
-
-
-
