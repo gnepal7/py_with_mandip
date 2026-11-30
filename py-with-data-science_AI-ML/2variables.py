@@ -45,8 +45,3 @@ print(type(rain))   # <class 'bool'>
 
 age = input("Enter your age: ")  # input function to get user input
 print(f"Your age is: {age}")
-
-
-
-
-
