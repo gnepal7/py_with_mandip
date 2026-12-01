@@ -60,3 +60,9 @@ check if item is in list or not
 """
 print("friday" in days)
 print("rday" in days)
+
+"""
+items in list are in order, allows duplicate, changable []
+items in tuple are in order, unchangable, ()
+items in set are in random order, {}
+"""
